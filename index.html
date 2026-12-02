@@ -317,6 +317,7 @@ section.block>.wrap{padding-block:96px}
 .cam-frame{aspect-ratio:16/9;max-width:100%;border:1px dashed #3a3a3a;display:grid;place-items:center;background:repeating-linear-gradient(135deg,transparent 0 12px,rgba(255,255,255,.015) 12px 24px)}
 .cam-v .cam-frame{aspect-ratio:9/16}.cam-s .cam-frame{aspect-ratio:1/1}#partygrid .cam-vgrid{margin-top:40px}
 .cam-wide{grid-column:span 2}
+@media (min-width:901px){#partygrid .cam-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#partygrid .cam-wide{grid-column:1/-1}}
 .cam-frame.real{border:1px solid var(--line);background:#000}
 .cam-frame.real video{width:100%;height:100%;object-fit:cover;display:block}
 .cam b{font-weight:600;font-size:.92rem}
@@ -718,7 +719,8 @@ const AV={"gangsta.trainer": "/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQ
     {t:"Un día en Bali",c:"life",l:"Lifestyle · Bali",o:"h",src:"media/cam-trio.mp4",poster:"media/cam-trio.jpg",u:["marcossclavijo","edgarcerro_","louis.trece"],wide:1},
     {t:"Mañanas lentas en Bali",c:"life",l:"Lifestyle · Bali",o:"h",src:"media/cam-mananas.mp4",poster:"media/cam-mananas.jpg",u:["edgarcerro_"],wide:1},
     {t:"Bali Sunset",c:"life",l:"Lifestyle · Reel",o:"v",src:"media/cam-sunset.mp4",poster:"media/cam-sunset.jpg"},
-    {t:"Sábado en Bowie",c:"party",l:"Discoteca · Concordia",o:"h",src:"media/ev-bowie.mp4",poster:"media/ev-bowie.jpg",u:["bowieconcordia_"],wide:1},
+    {t:"Baires, después de hora",c:"party",l:"Vlog · DJ set · Buenos Aires",o:"h",src:"media/ev-baires.mp4",poster:"media/ev-baires.jpg",u:["mateosalasx"],wide:1},
+    {t:"Sábado en Bowie",c:"party",l:"Discoteca · Concordia",o:"h",src:"media/ev-bowie.mp4",poster:"media/ev-bowie.jpg",u:["bowieconcordia_"]},
     {t:"DJ set en Chajarí",c:"party",l:"DJ set · Entre Ríos",o:"h",src:"media/ev-salas-1.mp4",poster:"media/ev-salas-1.jpg",u:["mateosalasx"]},
     {t:"DJ set · Con su forma",c:"party",l:"DJ set",o:"h",src:"media/ev-salas-2.mp4",poster:"media/ev-salas-2.jpg",u:["mateosalasx"]},
     {t:"¿Quién es Salas?",c:"party",l:"DJ set · Fiesta CLUBPROD",role:"Edición y color",o:"s",src:"media/ev-salas-3.mp4",poster:"media/ev-salas-3.jpg",u:["mateosalasx"]},
